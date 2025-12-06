@@ -1,0 +1,11 @@
+framework module SpeechToTextField {
+  umbrella header "SpeechToTextField.h"
+  export *
+
+  module * { export * }
+}
+
+module SpeechToTextField.Swift {
+  header "SpeechToTextField-Swift.h"
+  requires objc
+}

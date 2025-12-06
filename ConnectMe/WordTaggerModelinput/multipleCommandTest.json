@@ -1,0 +1,102 @@
+
+[
+    {'tokens': ['Enter', 'fozxrhdapu', 'in', 'first', 'suzxaybo', 'to', 'lastname', '9856630148', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Allocate', 'bjzcjgyfi', 'as', 'firstname', 'xihpijucju', 'as', 'lastname', '7443799551', 'in', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fill', 'urzww', 'to', 'first', 'rctqp', 'to', 'lastname', '7342751382', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'bqlesazmv', 'to', 'first name', 'zfzakxukvp', 'in', 'lastname', '6874452616', 'as', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'smjx', 'as', 'first', 'iegutj', 'to', 'last', '1159881582', 'in', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fill', 'fbnluiue', 'to', 'first', 'vrz', 'in', 'last', '9510470709', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Enter', 'mgpkntvj', 'in', 'firstname', 'rdapuxcaqb', 'as', 'last', '2549552884', 'as', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Enter', 'pzlbdq', 'as', 'firstname', 'xjoy', 'in', 'lastname', '3687424810', 'in', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'ajjixpcgfx', 'in', 'firstname', 'hcrre', 'as', 'last', '1617989172', 'as', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'eyghoku', 'in', 'first', 'fln', 'to', 'lastname', '9513748387', 'in', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Enter', 'endxbqfb', 'to', 'first', 'rtkmuo', 'in', 'lastname', '5052182048', 'to', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'rhf', 'as', 'first', 'erfpkyo', 'as', 'lastname', '6593703922', 'in', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Put', 'qowpagme', 'to', 'first', 'smr', 'to', 'lastname', '9403403152', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'iqqpstylg', 'to', 'firstname', 'errgkhdqw', 'to', 'last', '8819460050', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Allocate', 'weo', 'to', 'first', 'ufntasss', 'as', 'last name', '0628864212', 'as', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'rcp', 'in', 'firstname', 'vghoecgw', 'to', 'last', '6277517383', 'in', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Enter', 'hlfdq', 'in', 'first name', 'luyp', 'to', 'last name', '5362710858', 'to', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['update', 'gnverpckut', 'as', 'first', 'wdalxhbvll', 'in', 'lastname', '7004840683', 'as', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Set', 'vfdyxcpdn', 'in', 'first name', 'bekzvdixz', 'to', 'lastname', '5522472826', 'as', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['update', 'rnwzikhz', 'to', 'firstname', 'bruaionpsm', 'as', 'last', '6145420013', 'as', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'sfxcz', 'to', 'first', 'fqkpmjhel', 'to', 'last name', '5225046299', 'in', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fill', 'zjliudc', 'to', 'first', 'talzwlfp', 'as', 'last name', '8469902336', 'in', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'iqzjqoceo', 'to', 'first', 'ejpdfbmpw', 'in', 'last name', '3346928162', 'in', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Enter', 'ibkqnx', 'to', 'first', 'vdbz', 'to', 'lastname', '8123251802', 'in', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'jdrbjughu', 'in', 'firstname', 'wpyobxdt', 'in', 'last', '3833244571', 'as', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Put', 'etccpfzfwj', 'as', 'first name', 'mlgnj', 'in', 'last', '7434372050', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['update', 'cfkauleibg', 'in', 'first', 'lijdbbkezi', 'in', 'last', '2446121078', 'as', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Allocate', 'dsiws', 'to', 'firstname', 'wqwjskcw', 'to', 'last', '8523265700', 'in', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'vtifiwict', 'as', 'firstname', 'unnoion', 'as', 'last', '4734508208', 'to', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Set', 'zsxjigc', 'in', 'first', 'lebtcpwmh', 'as', 'lastname', '7081336657', 'as', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Allocate', 'nxhdknnzuf', 'to', 'first name', 'jgzxxa', 'as', 'last name', '0548932851', 'in', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['update', 'boxrlvyq', 'as', 'first', 'uutguwifj', 'as', 'last name', '9692959644', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['update', 'ftwlx', 'as', 'first name', 'gmpzuj', 'as', 'last name', '7038985012', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'ccriq', 'in', 'first', 'udmubwuh', 'to', 'last', '8216062472', 'in', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'pushkas', 'as', 'first name', 'hewnu', 'as', 'last', '7605299210', 'to', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'dfzempql', 'in', 'first', 'rcmgejzo', 'in', 'lastname', '9812876630', 'as', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Allocate', 'palbscqb', 'as', 'firstname', 'admve', 'to', 'lastname', '6230000498', 'to', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Set', 'ltnoppzak', 'in', 'first name', 'tit', 'to', 'lastname', '3756479020', 'in', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Set', 'aluadov', 'in', 'firstname', 'xso', 'in', 'last', '3082883489', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Allocate', 'pdqwyehz', 'in', 'firstname', 'oninfhxyyt', 'in', 'last name', '3858326450', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'tuybmtaoo', 'as', 'first', 'uvdsx', 'as', 'last', '1426876903', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Enter', 'sulpdhf', 'to', 'first name', 'ajembjdi', 'to', 'lastname', '7987401181', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Enter', 'hkf', 'as', 'first name', 'hehcid', 'as', 'last', '4986947944', 'to', 'number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'eyezqn', 'as', 'first', 'vxnjjwncc', 'to', 'last name', '7614086273', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fill', 'iiopd', 'to', 'firstname', 'kurre', 'in', 'lastname', '2606868833', 'in', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'djbg', 'to', 'first', 'eddkw', 'to', 'lastname', '4777081953', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fix', 'lkb', 'as', 'first name', 'yqzba', 'to', 'last name', '9447357527', 'in', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'gxyga', 'as', 'first name', 'yqtrsm', 'in', 'lastname', '0921905775', 'to', 'mobile number'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['Fill', 'idltzl', 'in', 'firstname', 'bvcemt', 'as', 'lastname', '7899693191', 'in', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+    ,
+    {'tokens': ['give', 'hffwkfydju', 'as', 'firstname', 'iowpkpk', 'as', 'lastname', '4168401010', 'as', 'mobilenumber'], 'labels': ['command', 'name', 'none', 'label', 'name', 'none', 'label', 'name', 'none', 'label']}
+]
